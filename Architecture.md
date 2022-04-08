@@ -1,0 +1,1 @@
+Platform is node.js / Express.js for fast building the project / Using MVC / Models is using big data MongoDB and Mongoose / Views is powered by Handlebars
